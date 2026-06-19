@@ -1,0 +1,9 @@
+.env
+devflow.db
+*.sqlite
+*.sqlite3
+report_*.html
+__pycache__/
+*.py[cod]
+.streamlit/
+venv/
